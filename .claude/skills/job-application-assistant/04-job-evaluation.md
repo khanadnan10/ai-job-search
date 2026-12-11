@@ -66,9 +66,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Flutter, Dart, Android/iOS, Clean Architecture, MVVM, Riverpod, Bloc, Provider, Dio/REST APIs, BLE/IoT hardware integration, Payment Gateways (Razorpay/HDFC), Performance Optimization, Firebase/Supabase
+**Moderate match areas:** C++, Go, SQL, PostgreSQL, WebSockets, CI/CD (GitHub Actions), Unit Testing/TDD, SDE-I general software engineering
+**Weak match areas:** Senior backend/distributed systems in production, native Swift/Kotlin-only roles without Flutter, ML/data science research
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -80,9 +80,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Production Flutter & cross-platform mobile systems (Android/iOS), BLE/IoT hardware integration, multi-tenant white-label apps, performance optimization, payment gateway migration
+**Moderate:** Full-stack/backend with Supabase/PostgreSQL/Go, developer CLI tooling (pub.dev), CI/CD optimization
+**Entry-level:** Pure backend/distributed systems or SDE-II roles requiring deep backend production experience
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -113,19 +113,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Transition into a high-ownership Mobile / Cross-Platform Systems Engineer or SDE-I role at an engineering-driven product company (₹15–25 LPA+ in India or sponsored international role)
+- Deepen systems, backend (Go/SQL), and DSA depth to grow beyond pure mobile into broader software engineering (SDE-II / Full-Stack)
+- Work on impactful products with strong engineering culture and remote/hybrid flexibility
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: Architectural design, performance & concurrency debugging, hardware/BLE integration, building from scratch, mentoring, CI/CD automation
+- Tasks that drain: Pure UI slicing with no architectural ownership, repetitive maintenance without engineering rigor
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Current CTC ₹6.2 LPA; targeting ₹15–25 LPA+ in India (or competitive sponsored international package); ~90-day notice period
+- **Flexibility**: Remote – India (priority 1) or Bengaluru hybrid/on-site (priority 2); open to Germany, Switzerland, UAE, Canada, USA with visa sponsorship
+- **Professional development**: Expanding beyond Flutter into broader software engineering and systems design
 
 ### 6. Salary Benchmark (Optional)
 

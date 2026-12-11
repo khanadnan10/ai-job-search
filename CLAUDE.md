@@ -1,10 +1,10 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Adnan Mohammad Khan
 
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Adnan Mohammad Khan, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,84 +16,76 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Adnan Mohammad Khan
+- **Location:** Bengaluru, India (Remote-India, Bengaluru hybrid/on-site, or international with visa sponsorship)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
-  <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
-  working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
-  undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
-  lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
-  04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+  | English | Fluent |
+  | Hindi | Native |
+  | Urdu | Conversational |
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Employed (SDE-I at Enercent Technologies / Reliance Jio; ~90-day notice period)
+- **LinkedIn headline:** "Software Engineer – Mobile & Cross-Platform Systems | Flutter · Dart · Android · iOS · BLE · REST APIs · Clean Architecture"
 
 ### Work authorization
-<!-- One entry per country you apply in, always naming the country, entries separated by "; ".
-"Denmark: citizen, no sponsorship needed" skips the Eligibility Gate for postings in Denmark only.
-Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
-for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
-Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** India: citizen, no sponsorship needed; Germany: requires sponsorship; Switzerland: requires sponsorship; UAE: requires sponsorship; Canada: requires sponsorship; USA: requires sponsorship
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **B.Tech in Computer Science Engineering** (August 2020 - May 2024) - NRI Institute of Information Science and Technology, Bhopal, India
+  - CGPA: 8.52
+  - Topics: Data Structures & Algorithms, Software Engineering, Object-Oriented Programming, Databases, Operating Systems
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **SDE-I** (June 2024 - Present) - **Enercent Technologies (Reliance Jio)** (Bengaluru, India · Hybrid)
+  - Built and maintained a portfolio of nine production Flutter applications (including multi-tenant white-label apps and TruePower / Aries 7kW Pro companion app, rated 4.6 with 5K+ Google Play installs) using Clean Architecture across Android and iOS.
+  - Engineered real-time concurrent session-state management to resolve data races between simultaneous EV-charging sessions and implemented BLE communication workflows (discovery, connection, command execution, real-time sync).
+  - Reduced app startup time by ~50% (6s → 3s) and overall runtime performance by ~35% via lazy loading, widget rebuild optimization, isolate-based processing, and offline-first sync; reduced failed API requests by ~25% via resilient Dio networking.
+  - Migrated payment gateway integration from Razorpay to HDFC, owned production release management/deployment sign-off across white-label flavors, added unit tests and FCM push notifications, and mentored a Flutter intern for 2 months.
+- **Flutter Developer Intern** (September 2023 - December 2023) - **AIE Technologies Pvt Ltd** (Remote)
+  - Redesigned chart/analytics screens, authentication flow, and UI animations (Lottie, Rive) with local data persistence from Figma designs; fixed memory leaks and maintained 60fps rendering.
+- **Flutter Developer Intern** (March 2023 - April 2023) - **Kaza** (Pune · Remote)
+  - Built Flutter features with Provider, REST APIs, Firebase Firestore, and map-based UI; reduced deployment time by 94% (90 min → 5 min) by optimizing GitHub Actions workflows.
+- **Flutter Developer Intern** (November 2022 - February 2023) - **CRTD Technologies** (Bhopal · On-site)
+  - Owned majority of feature development, local storage, responsive UI, REST API integration, and Provider state management.
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Dart, Flutter (Android, iOS), Clean Architecture, MVVM, MVC, SOLID Principles, Dependency Injection, Riverpod, Bloc, Provider, GetX
+- **Secondary:** C++, Go, SQL, REST APIs, Dio, go_router, WebSockets, Firebase Firestore, Supabase, PostgreSQL, Isar, Sqflite
+- **Domain:** Bluetooth Low Energy (BLE), IoT / Hardware Integration, Payment Gateways (Razorpay, HDFC), Isolates, Performance Optimization, Unit Testing, TDD, Multi-tenant White-label Releases
+- **Software:** Git, GitHub, GitHub Actions, Android Studio, VS Code, Xcode, Postman, Slack
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- None listed
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None listed
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- Winner - State Level Innothon 1.0
+- Campus Ambassador - Instoried
+- Participant - Codegoda 2022
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Ownership & Delivery** - Takes end-to-end ownership of production apps, release gates, and cross-functional rollouts
+- **Systems & Performance Mindset** - Diagnoses root causes (data races, startup bottlenecks, CI/CD pipelines) rather than shipping surface UI only
+- **Strengths:** Production mobile architecture, hardware/BLE integration, performance debugging, resilient networking, mentoring junior devs
+- **Growth areas:** Deepening backend/distributed systems & DSA for broader SDE-II / backend transitions
+- **Thrives in:** Engineering-driven product companies, startups, and SaaS teams with strong engineering culture, remote/hybrid flexibility, and meaningful technical ownership
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Building reliable, high-performance mobile and cross-platform systems that interact with real-world hardware and APIs
+- Architectural ownership, performance engineering, and expanding beyond mobile into broader software engineering
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- **Product-based companies & Engineering-driven startups:** SaaS, FinTech, EV/IoT, developer tools, consumer mobile
+- **International tech companies:** Remote-India or sponsored roles in Germany, Switzerland, UAE, Canada, USA
 
 ### Deal-breakers
-<!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Purely UI-slicing roles with no architectural ownership or engineering growth
+- Roles in Germany, Switzerland, UAE, Canada, or USA that explicitly refuse visa sponsorship
+- Compensation below current baseline (₹6.2 LPA; target ₹15–25 LPA+ in India)
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

@@ -1,8 +1,7 @@
-%% Example CV - [YOUR_NAME]
+%% Master CV - Adnan Mohammad Khan
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
@@ -44,7 +43,7 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Adnan Mohammad Khan - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -54,16 +53,16 @@
 \usepackage{import}
 
 % personal data
-\name{[First]}{[Last]}
+\name{Adnan Mohammad}{Khan}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
+\address{Bengaluru, India}{}{}
+\phone[mobile]{+91 7903451219}
+\email{Adnankhan104@hotmail.com}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
 % No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[https://linkedin.com/in/your-profile]}{\nolinkurl{[https://linkedin.com/in/your-profile]}}\\\href{[https://github.com/your-username]}{\nolinkurl{[https://github.com/your-username]}}\end{tabular}}
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://www.linkedin.com/in/adnanmdkhan}{\nolinkurl{https://www.linkedin.com/in/adnanmdkhan}}\\\href{https://github.com/khanadnan10}{\nolinkurl{https://github.com/khanadnan10}}\end{tabular}}
 
 \begin{document}
 
@@ -74,7 +73,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Software Engineer with 3 years of experience (2+ years full-time, 2.5+ years across internships) building production Flutter applications for real-world hardware—including BLE-based EV chargers retailed via Amazon—with a focus on Clean Architecture, reliable networking, and performance. Reduced app startup time by ~50\% (6s to 3s), cut failed API requests by ~25\%, and shipped an open-source CLI tool to pub.dev with 169+ downloads.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -84,15 +83,15 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Languages \& Mobile}: Dart, C++, Go, SQL, Flutter (Android, iOS).
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Architecture \& State}: Clean Architecture, MVVM, MVC, SOLID Principles, Dependency Injection, Riverpod, Bloc, Provider, GetX.
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Networking \& Storage}: Dio, go\_router, REST APIs, WebSockets, Firebase Firestore, FCM, Supabase, PostgreSQL, Isar, Sqflite.
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{Core Expertise}: Bluetooth Low Energy (BLE), IoT, Payment Gateway Integration (Razorpay, HDFC), Isolates, Performance Optimization, Unit Testing, TDD.
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Developer Tools}: Git, GitHub, GitHub Actions, Android Studio, VS Code, Xcode, Postman, Slack.
 
 \end{itemize}
 
@@ -105,31 +104,37 @@
 \begin{itemize}
 
 % --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{June 2024 -- Present}{SDE-I}{Enercent Technologies (Reliance Jio)}{Bengaluru, India (Hybrid)}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
+    \item Built and maintained a portfolio of nine production Flutter applications across Android and iOS using Clean Architecture and multi-tenant white-label architecture (flagship consumer app rated 4.6 with 5K+ Google Play installs).
+    \item Engineered real-time concurrent session-state management to resolve data races between simultaneous EV-charging sessions and implemented BLE workflows for smart EV chargers (including Aries 7kW Pro).
+    \item Reduced app startup time by ~50\% (6s to 3s) and improved overall runtime performance by ~35\% via lazy loading, widget rebuild optimization, isolate-based processing, and offline-first data sync.
+    \item Architected a resilient Dio networking layer (token refresh, cancellation, retries, centralized error handling), reducing failed API requests by ~25\%; migrated payments from Razorpay to HDFC and owned release sign-off.
+    \item Added unit tests for critical logic, integrated Firebase Cloud Messaging, and mentored a Flutter intern for two months.
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{Sept 2023 -- Dec 2023}{Flutter Developer Intern}{AIE Technologies Pvt Ltd}{Remote}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
+    \item Redesigned chart/analytics screens, authentication flow, and Lottie/Rive animations with local data persistence from Figma designs.
+    \item Fixed memory leaks and optimized widget rendering to maintain smooth 60fps performance across key screens.
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+% --- Earlier Roles ---
+\item{\cventry{Mar 2023 -- Apr 2023}{Flutter Developer Intern}{Kaza}{Pune, India (Remote)}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
+    \item Built Flutter features with Provider, REST APIs, Firebase Firestore, and map-based UI; cut deployment time by 94\% (90 min to 5 min) by optimizing GitHub Actions workflows.
+\end{itemize}}}
+
+\vspace{3pt}
+
+\item{\cventry{Nov 2022 -- Feb 2023}{Flutter Developer Intern}{CRTD Technologies}{Bhopal, India (On-site)}{}{\vspace{1pt}
+\begin{itemize}
+    \item Owned majority of feature development, local data storage, responsive UI, REST API integration, and Provider state management.
 \end{itemize}}}
 
 \end{itemize}
@@ -142,14 +147,8 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
-
-\vspace{3pt}
-
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{Aug 2020 -- May 2024}{B.Tech in Computer Science Engineering}{NRI Institute of Information Science and Technology}{Bhopal, India}{}{\vspace{1pt}
+CGPA: 8.52. Coursework: Data Structures \& Algorithms, Object-Oriented Programming, Databases, Operating Systems.
 }}
 
 \end{itemize}
@@ -161,17 +160,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
+\item {English (fluent), Hindi (native), Urdu (conversational).}
 \end{itemize}
 
 % ============================================================
@@ -181,7 +170,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Honors and Awards}
 \vspace{1pt}
 \begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item{\textbf{Winner, State Level Innothon 1.0} | Campus Ambassador at Instoried | Participant, Codegoda 2022.}
 \end{itemize}
 
 % ============================================================

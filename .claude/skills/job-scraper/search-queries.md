@@ -13,10 +13,10 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 ## Search Sites
 
 Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by the community `linkedin-search` CLI once installed
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+- **linkedin.com/jobs** - LinkedIn job listings (filter: India / Bengaluru / Remote, plus Germany, Switzerland, UAE, Canada, USA with sponsorship); also covered by the community `linkedin-search` CLI once installed
+- **wellfound.com** - Startup & product engineering roles (Remote / Bengaluru / International)
+- **naukri.com** - India's largest general job board (Bengaluru / Remote)
+- **instahyre.com** - Product-based & engineering-driven startup roles in India
 
 Secondary (company career pages via Google):
 - Direct Google searches with `site:` filters for known target companies
@@ -29,91 +29,94 @@ Each priority has two kinds of block. **Plain terms** blocks are what the portal
 
 **Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: Mobile & Cross-Platform Systems (Flutter / Dart)
 
 These match your strongest and most desired career direction.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_PRIMARY_JOB_TITLE_1]
-[YOUR_PRIMARY_JOB_TITLE_2]
-[YOUR_KEY_SKILL]
+Flutter Developer
+Flutter Engineer
+Mobile Application Engineer
+Mobile Software Engineer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
+site:linkedin.com/jobs "Flutter Developer" India
+site:linkedin.com/jobs "Flutter Engineer" Bengaluru OR Remote
+site:wellfound.com "Flutter" remote OR Bengaluru
+site:naukri.com "Flutter Developer" Bengaluru
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
+### Priority 2: BLE / IoT & Hardware-Connected Mobile
 
 These match your domain expertise.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_DOMAIN_KEYWORD_1]
-[YOUR_DOMAIN_KEYWORD_2]
+Flutter BLE
+Mobile IoT Engineer
+Flutter Clean Architecture
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:linkedin.com/jobs Flutter BLE OR IoT Bengaluru OR India
+site:linkedin.com/jobs "Mobile Engineer" BLE OR IoT remote
+site:wellfound.com "Mobile Engineer" IoT OR hardware
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 3: General Software Development Engineer (SDE-I)
 
 Adjacent roles you could pivot into.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_ADJACENT_TITLE_1]
-[YOUR_ADJACENT_TITLE_2]
+Software Development Engineer I
+SDE-I
+Cross-Platform Engineer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:linkedin.com/jobs "SDE-I" Flutter OR Mobile Bengaluru OR Remote
+site:linkedin.com/jobs "Software Engineer" Dart OR Flutter India
 ```
 
-### Priority 4: Broader Technical / Consulting
+### Priority 4: International Sponsored Mobile / Flutter Roles
 
-Wider net for general technical roles.
+Wider net for sponsored roles in priority target countries.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_KEY_SKILL] developer
-technical consultant
+Flutter Engineer visa sponsorship
+Mobile Engineer relocation
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:linkedin.com/jobs "Flutter" Germany OR Switzerland "visa sponsorship"
+site:linkedin.com/jobs "Flutter" UAE OR Canada OR USA
+site:wellfound.com "Flutter Engineer" remote
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+When evaluating results, verify the job location matches your priority tiers:
+- Remote – India (Priority 1 - Ideal)
+- Bengaluru, India (Priority 2 - Ideal)
+- Germany, Switzerland, UAE, Canada, USA with employer visa sponsorship (Priority 3–7 - Acceptable)
+- Other Indian cities requiring non-remote relocation (borderline - evaluate compensation/role)
+- International roles explicitly stating no visa sponsorship (too far / excluded by Eligibility Gate)
 
 ## Language Filter
 

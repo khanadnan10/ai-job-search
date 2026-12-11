@@ -16,26 +16,33 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 <!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 1. Concurrent EV-Charging Session-State Race Condition (Concurrency & Architecture)
+**S:** At Enercent Technologies, simultaneous EV-charging sessions rendered on the same screen in production Flutter apps were experiencing data races and state-consistency bugs.
+**T:** Diagnose the root cause and design a reliable concurrent session-state management mechanism across the multi-tenant white-label apps.
+**A:** Redesigned real-time session-state isolation and synchronization using Clean Architecture boundaries so each active charging session's BLE/API stream updates deterministically without cross-session interference.
+**R:** Eliminated a recurring class of production data-consistency bugs across the app portfolio.
+**Use for:** "Tell me about a hard bug you solved", "How do you handle concurrency/state management?"
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 2. TruePower & EV App Startup + Runtime Performance Optimization (Performance Engineering)
+**S:** Production Flutter apps in the EV-charging portfolio suffered from ~6s cold startup times and frame drops during heavy background sync.
+**T:** Cut startup latency and improve overall runtime responsiveness without breaking offline-first reliability.
+**A:** Introduced lazy loading, widget rebuild optimization, isolate-based background processing, legacy code refactoring, and offline-first data sync.
+**R:** Reduced app startup time by ~50% (6s → 3s) and improved overall runtime performance by ~35%.
+**Use for:** "Tell me about a performance optimization", "How do you profile and optimize mobile apps?"
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 3. Resilient Dio Networking & Payment Gateway Migration (Reliability & Ownership)
+**S:** Mobile apps communicating with chargers and backend APIs experienced ~25% higher failed requests under flaky networks, and the business needed to migrate payments from Razorpay to HDFC.
+**T:** Build a fault-tolerant networking layer and execute the payment gateway migration with zero production disruption across white-label flavors.
+**A:** Architected a centralized Dio networking layer (token refresh, request cancellation, retry strategies, centralized error handling) and led the Razorpay-to-HDFC migration plus release sign-off gates.
+**R:** Reduced failed API requests by ~25% and shipped the HDFC payment migration cleanly across all white-label app flavors.
+**Use for:** "Describe end-to-end ownership", "How do you handle API reliability and third-party integrations?"
+
+### 4. Arise CLI & CI/CD Pipeline Optimization (Developer Tooling & Automation)
+**S:** Bootstrapping new Flutter projects with consistent Clean Architecture and routing was repetitive, and at Kaza, GitHub Actions deployments took 90 minutes.
+**T:** Automate project scaffolding via an open-source CLI and optimize CI/CD deployment workflows.
+**A:** Built Arise (YAML-driven template engine in Dart with automated GitHub Actions CI) and refactored Kaza's GitHub Actions pipeline.
+**R:** Published Arise v1.1.0 to pub.dev with 0 validation warnings and 169+ downloads; cut Kaza's deployment time by 94% (90 min → 5 min).
+**Use for:** "Tell me about a side project or automation you built", "How do you improve team velocity?"
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 
